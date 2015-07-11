@@ -70,3 +70,10 @@ refresh function callback<br><br>
 html element render container<br>
 `onInfiniteScroll`<br>
 pull to load more function callback<br>
+
+## JS files notifications `notification.js`
+Steps -> <br>1. registered notification with unique identifier and function callback -> <br> 2. call notification by passing identifier and param state.<br>
+**Register notification**<br>
+`notificationCenter.defaultCenter().registerNotificationWithIdentifier({identifier},{function callback})`<br>
+**Fire notification**<br>
+`notificationCenter.defaultCenter().callNotificationWithIdnetifier({identifier},{param state})`
