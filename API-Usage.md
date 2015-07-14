@@ -77,3 +77,15 @@ Steps -> <br>1. registered notification with unique identifier and function call
 `notificationCenter.defaultCenter().registerNotificationWithIdentifier({identifier},{function callback})`<br>
 **Fire notification**<br>
 `notificationCenter.defaultCenter().callNotificationWithIdnetifier({identifier},{param state})`
+
+## File API
+**File upload(multiple) Weixin**<br>
+* `api.weixinImageUploader(serverIds,completion)`<br>
+serverIds are mediaIds get from weixin image uploading service after client's images are uploaded<br>
+completion -> function callback when images are successfully uploaded<br><br>
+
+## iShangmai API Services Connector `api.js`
+API connector to ishangmai backend services
+
+## Tags API `tags.js`
+**To be continued**
